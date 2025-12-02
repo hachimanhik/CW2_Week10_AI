@@ -1,3 +1,5 @@
 # Ignore Streamlit secrets
 .streamlit/
 Week10/.streamlit/
+.idea/
+
